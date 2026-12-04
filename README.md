@@ -10,17 +10,17 @@ offline entry from the facts in `topics.json`, so the workflow does not fail.
 ## Latest entries
 
 <!-- JOURNAL:START -->
-**Current streak:** 2 day(s) · **Total entries:** 30
+**Current streak:** 3 day(s) · **Total entries:** 31
 
 | Day | Date | Topic |
 |---:|---|---|
+| 31 | 2026-12-04 | [Docker multi-stage builds](journal/2026/12/2026-12-04.md) |
 | 30 | 2026-12-03 | [GitHub Actions caching](journal/2026/12/2026-12-03.md) |
 | 29 | 2026-12-02 | [pytest fixtures](journal/2026/12/2026-12-02.md) |
 | 27 | 2026-11-30 | [DSA pattern: binary search on answer](journal/2026/11/2026-11-30.md) |
 | 26 | 2026-11-29 | [DSA pattern: two pointers](journal/2026/11/2026-11-29.md) |
 | 25 | 2026-11-28 | [DSA pattern: sliding window](journal/2026/11/2026-11-28.md) |
 | 24 | 2026-11-27 | [Security basics: JWT pitfalls](journal/2026/11/2026-11-27.md) |
-| 23 | 2026-11-26 | [Security basics: SQL injection](journal/2026/11/2026-11-26.md) |
 <!-- JOURNAL:END -->
 
 ## How it works
