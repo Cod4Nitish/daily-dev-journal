@@ -10,17 +10,17 @@ offline entry from the facts in `topics.json`, so the workflow does not fail.
 ## Latest entries
 
 <!-- JOURNAL:START -->
-**Current streak:** 2 day(s) · **Total entries:** 38
+**Current streak:** 3 day(s) · **Total entries:** 39
 
 | Day | Date | Topic |
 |---:|---|---|
+| 40 | 2026-12-13 | [functools: lru_cache and partial](journal/2026/12/2026-12-13.md) |
 | 39 | 2026-12-12 | [Type hints with Protocol](journal/2026/12/2026-12-12.md) |
 | 38 | 2026-12-11 | [asyncio tasks and gather](journal/2026/12/2026-12-11.md) |
 | 36 | 2026-12-09 | [Context managers and contextlib](journal/2026/12/2026-12-09.md) |
 | 35 | 2026-12-08 | [Dataclasses vs Pydantic models](journal/2026/12/2026-12-08.md) |
 | 34 | 2026-12-07 | [Embeddings and cosine similarity](journal/2026/12/2026-12-07.md) |
 | 33 | 2026-12-06 | [HTTP caching headers](journal/2026/12/2026-12-06.md) |
-| 32 | 2026-12-05 | [Automation with Python scripts](journal/2026/12/2026-12-05.md) |
 <!-- JOURNAL:END -->
 
 ## How it works
