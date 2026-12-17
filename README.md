@@ -10,17 +10,17 @@ offline entry from the facts in `topics.json`, so the workflow does not fail.
 ## Latest entries
 
 <!-- JOURNAL:START -->
-**Current streak:** 2 day(s) · **Total entries:** 41
+**Current streak:** 3 day(s) · **Total entries:** 42
 
 | Day | Date | Topic |
 |---:|---|---|
+| 44 | 2026-12-17 | [Auth with JWT and OAuth2 scopes](journal/2026/12/2026-12-17.md) |
 | 43 | 2026-12-16 | [Background tasks vs queues](journal/2026/12/2026-12-16.md) |
 | 42 | 2026-12-15 | [Request validation with Pydantic v2](journal/2026/12/2026-12-15.md) |
 | 40 | 2026-12-13 | [functools: lru_cache and partial](journal/2026/12/2026-12-13.md) |
 | 39 | 2026-12-12 | [Type hints with Protocol](journal/2026/12/2026-12-12.md) |
 | 38 | 2026-12-11 | [asyncio tasks and gather](journal/2026/12/2026-12-11.md) |
 | 36 | 2026-12-09 | [Context managers and contextlib](journal/2026/12/2026-12-09.md) |
-| 35 | 2026-12-08 | [Dataclasses vs Pydantic models](journal/2026/12/2026-12-08.md) |
 <!-- JOURNAL:END -->
 
 ## How it works
