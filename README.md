@@ -10,17 +10,17 @@ offline entry from the facts in `topics.json`, so the workflow does not fail.
 ## Latest entries
 
 <!-- JOURNAL:START -->
-**Current streak:** 7 day(s) · **Total entries:** 46
+**Current streak:** 8 day(s) · **Total entries:** 47
 
 | Day | Date | Topic |
 |---:|---|---|
+| 49 | 2026-12-22 | [Indexes: when they hurt](journal/2026/12/2026-12-22.md) |
 | 48 | 2026-12-21 | [Rate limiting an API](journal/2026/12/2026-12-21.md) |
 | 47 | 2026-12-20 | [WebSockets for live updates](journal/2026/12/2026-12-20.md) |
 | 46 | 2026-12-19 | [Testing with TestClient and overrides](journal/2026/12/2026-12-19.md) |
 | 45 | 2026-12-18 | [Middleware and request IDs](journal/2026/12/2026-12-18.md) |
 | 44 | 2026-12-17 | [Auth with JWT and OAuth2 scopes](journal/2026/12/2026-12-17.md) |
 | 43 | 2026-12-16 | [Background tasks vs queues](journal/2026/12/2026-12-16.md) |
-| 42 | 2026-12-15 | [Request validation with Pydantic v2](journal/2026/12/2026-12-15.md) |
 <!-- JOURNAL:END -->
 
 ## How it works
