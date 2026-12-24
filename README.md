@@ -10,17 +10,17 @@ offline entry from the facts in `topics.json`, so the workflow does not fail.
 ## Latest entries
 
 <!-- JOURNAL:START -->
-**Current streak:** 9 day(s) · **Total entries:** 48
+**Current streak:** 10 day(s) · **Total entries:** 49
 
 | Day | Date | Topic |
 |---:|---|---|
+| 51 | 2026-12-24 | [Transactions and isolation levels](journal/2026/12/2026-12-24.md) |
 | 50 | 2026-12-23 | [Postgres EXPLAIN ANALYZE basics](journal/2026/12/2026-12-23.md) |
 | 49 | 2026-12-22 | [Indexes: when they hurt](journal/2026/12/2026-12-22.md) |
 | 48 | 2026-12-21 | [Rate limiting an API](journal/2026/12/2026-12-21.md) |
 | 47 | 2026-12-20 | [WebSockets for live updates](journal/2026/12/2026-12-20.md) |
 | 46 | 2026-12-19 | [Testing with TestClient and overrides](journal/2026/12/2026-12-19.md) |
 | 45 | 2026-12-18 | [Middleware and request IDs](journal/2026/12/2026-12-18.md) |
-| 44 | 2026-12-17 | [Auth with JWT and OAuth2 scopes](journal/2026/12/2026-12-17.md) |
 <!-- JOURNAL:END -->
 
 ## How it works
